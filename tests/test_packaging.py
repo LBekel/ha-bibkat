@@ -35,7 +35,7 @@ def test_manifest_and_hacs_metadata():
     manifest = json.loads((INTEGRATION / "manifest.json").read_text())
     hacs = json.loads((ROOT / "hacs.json").read_text())
     assert manifest["domain"] == "bibkat"
-    assert manifest["version"] == "0.1.2"
+    assert manifest["version"] == "0.1.3"
     assert manifest["iot_class"] == "cloud_polling"
     assert manifest["config_flow"]
     assert "http" in manifest["dependencies"]
